@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <md:EntityDescriptor xmlns:md="urn:oasis:names:tc:SAML:2.0:metadata"
-    entityID="https://hawaii.yuja.com">
+    entityID="https://hawaii.video.yuja.com">
   <md:SPSSODescriptor
       AuthnRequestsSigned="false"
       WantAssertionsSigned="true"
@@ -8,7 +8,7 @@
     <md:NameIDFormat>urn:oasis:names:tc:SAML:1.1:nameid-format:emailAddress</md:NameIDFormat>
     <md:AssertionConsumerService
         Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST"
-        Location="https://hawaii.yuja.com/D/SamlReceiveResponse"
+        Location="https://hawaii.video.yuja.com/D/SamlReceiveResponse"
         index="0"
         isDefault="true"/>
   </md:SPSSODescriptor>
